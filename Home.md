@@ -1,8 +1,8 @@
 # Welcome to the NoSympathy API List!
 
-# Version 2 endpoints
+## Version 2 endpoints
 
-## Achievements
+### Achievements
 * achievements: Returns information about achievements
 * achievements/daily: Returns information about daily achievements
 * achievements/groups: Returns information about achievement groups.
@@ -60,9 +60,9 @@
 * worlds: Returns world names
 
                                               
-# Version 1 endpoints
+## Version 1 endpoints
 
-## The API version 1 provides the following endpoints:
+### The API version 1 provides the following endpoints:
 
 #### Dynamic events
 * events: Returns the current status of events for a specific world.
