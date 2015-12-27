@@ -1,6 +1,6 @@
-                                           # Welcome to the NoSympathy API List!
+# Welcome to the NoSympathy API List!
 
- # Version 2 endpoints
+# Version 2 endpoints
 
 ## Achievements
 * achievements: Returns information about achievements
@@ -60,7 +60,7 @@
 * worlds: Returns world names
 
                                               
-                                               # Version 1 endpoints
+# Version 1 endpoints
 
 ## The API version 1 provides the following endpoints:
 
