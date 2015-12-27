@@ -82,13 +82,3 @@
 * recipe_details: Returns detailed information about a recipe.
 * skins: Returns a list of skins.
 * skin_details: Returns detailed information about a skin.
-
-#### Map information(Not yet developmentally ready)
-* continents: Returns a list of continents and information about each continent.
-* maps: Returns a list of maps in the game.
-* map_floor: Returns detailed information about a map floor
-
-#### World vs. World
-* wvw/matches: Returns the currently running WvW matches.
-* wvw/match_details: Returns details about a WvW match.
-* wvw/objective_names: Returns a list of WvW objective names.
