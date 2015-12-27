@@ -1,6 +1,6 @@
                                            # Welcome to the NoSympathy API List!
 
- # Version 1 endpoints
+ # Version 2 endpoints
 
 ## Achievements
 * achievements: Returns information about achievements
@@ -33,18 +33,18 @@
 * guild/:id/members: Returns information about members of a guild.
 * guild/:id/ranks: Returns information about the permission ranks of a guild.
 
-#### Items ###### (Not yet development ready)
+#### Items(Not yet developmentally ready)
 * items: Returns information about items
 * materials: Returns information about materials
 * recipes: Returns information about recipes
 * recipes/search: A search interface for recipes
 * skins: Returns information about skins
 
-#### Map information ###### (Not yet development ready)
+#### Map information(Not yet developmentally ready)
 * continents: Returns a list of continents and information about each continent
 * maps: Returns information about maps in the game
 
-#### Trading post ###### (Not yet development ready)
+#### Trading post(Not yet developmentally ready)
 * commerce/listings: Returns trading post listings
 * commerce/exchange: Returns gem exchange prices
 * commerce/prices: Returns buy and sell listing information
@@ -55,7 +55,7 @@
 
 #### Miscellaneous
 * build: Returns the current build id
-* colors: Returns information about dye colors ######(Not yet development ready)
+* colors: Returns information about dye colors(Not yet developmentally ready)
 * files: Returns commonly requested assets
 * worlds: Returns world names
 
@@ -75,7 +75,7 @@
 #### Guilds
 * guild_details: Returns detailed information about a guild.
 
-#### Items ###### (Not yet development ready)
+#### Items(Not yet developmentally ready)
 * items: Returns a list of discovered items.
 * item_details: Returns detailed information about an item.
 * recipes: Returns a list of discovered recipes.
@@ -83,7 +83,7 @@
 * skins: Returns a list of skins.
 * skin_details: Returns detailed information about a skin.
 
-#### Map information ###### (Not yet development ready)
+#### Map information(Not yet developmentally ready)
 * continents: Returns a list of continents and information about each continent.
 * maps: Returns a list of maps in the game.
 * map_floor: Returns detailed information about a map floor
